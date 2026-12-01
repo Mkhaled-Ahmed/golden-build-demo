@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة التكلفة | البناء الذهبي (نموذج مفهوم)</title>
+<meta name="description" content="احسب تكلفة مشروعك التقريبية في ثوانٍ.">
+<link rel="preload" href="Kufi.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="Vazir.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" as="image" href="cranes.webp">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="">
+<a class="skip" href="#main">تخطي إلى المحتوى</a>
+<header id="hd"><div class="wrap nav">
+  <a class="logo" href="index.html" aria-label="البناء الذهبي، الرئيسية">البناء <b>الذهبي</b></a>
+  <nav class="links" aria-label="التنقل الرئيسي"><a class="tl" href="index.html">الرئيسية</a><a class="tl" href="services.html">خدماتنا</a><a class="tl" href="projects.html">أعمالنا</a><a class="tl" href="calculator.html" aria-current="page">حاسبة التكلفة</a><a class="tl" href="contact.html">تواصل معنا</a></nav>
+  <a class="btn line" href="contact.html">اطلب عرض سعر</a>
+  <button class="mb" id="mb" aria-label="القائمة" aria-expanded="false" aria-controls="mnav"><span class="bar"></span></button>
+</div></header>
+<div class="mnav" id="mnav"><a class="l" href="index.html">الرئيسية</a><a class="l" href="services.html">خدماتنا</a><a class="l" href="projects.html">أعمالنا</a><a class="l" href="calculator.html" aria-current="page">حاسبة التكلفة</a><a class="l" href="contact.html">تواصل معنا</a><a class="btn fill" href="contact.html">اطلب عرض سعر</a></div>
+<main id="main">
+<section class="pgh"><div class="ph"><img src="cranes.webp" alt="" style="object-position:50% 40%"></div>
+<div class="in"><div class="crumb"><a href="index.html">الرئيسية</a><span>/</span><span>حاسبة التكلفة</span></div><h1>كم سيكلف مشروعك؟</h1><p>اختر نوع العمل ومستوى الخامات والمساحة. النتيجة تقدير أولي، ونؤكدها بعد المعاينة.</p></div></section>
+<section class="sec" id="calc" style="padding-block:var(--s9)"><div class="wrap">
+  <div class="calc rv">
+    <div class="in">
+      <div class="fld"><div class="lb">نوع العمل</div>
+        <div class="seg" role="radiogroup" aria-label="نوع العمل">
+          <input type="radio" name="svc" id="s1" value="4500" data-l="بناء" checked><label for="s1">بناء وهيكل</label>
+          <input type="radio" name="svc" id="s2" value="3200" data-l="تشطيب"><label for="s2">تشطيب كامل</label>
+          <input type="radio" name="svc" id="s3" value="2200" data-l="ترميم"><label for="s3">ترميم وتجديد</label>
+          <input type="radio" name="svc" id="s4" value="1800" data-l="تصميم داخلي"><label for="s4">تصميم داخلي</label>
+        </div></div>
+      <div class="fld"><div class="lb">مستوى الخامات</div>
+        <div class="seg t3" role="radiogroup" aria-label="مستوى الخامات">
+          <input type="radio" name="mat" id="m1" value="1" data-l="اقتصادي"><label for="m1">اقتصادي</label>
+          <input type="radio" name="mat" id="m2" value="1.35" data-l="متوسط" checked><label for="m2">متوسط</label>
+          <input type="radio" name="mat" id="m3" value="1.8" data-l="فاخر"><label for="m3">فاخر</label>
+        </div></div>
+      <div class="fld" style="margin-bottom:0"><label for="area">المساحة <output id="areaOut">150 م²</output></label>
+        <input id="area" type="range" min="30" max="1000" step="10" value="150"></div>
+    </div>
+    <div class="out">
+      <div><small>التكلفة التقديرية</small><div class="price" id="price" aria-live="polite">0<em>ج.م</em></div><small id="range"></small></div>
+      <div class="bl" id="bl"></div>
+      <p class="note">تقدير أولي بأسعار السوق ولا يُعد عرضاً ملزماً.</p>
+      <a class="btn fill" id="calcCta" href="contact.html" style="justify-content:center">أرسل هذا التقدير على واتساب</a>
+    </div>
+  </div>
+</div></section>
+<section class="sec dk" style="padding-block:var(--s9)"><div class="wrap">
+  <h2 class="rv" style="max-width:20ch;margin-bottom:var(--s7)">ماذا يشمل التقدير؟</h2>
+  <ol class="steps" style="max-width:760px">
+    <li class="rv"><div><h3>مواد</h3><p>الخرسانة والحديد والتشطيبات حسب مستوى الخامات الذي اخترته.</p></div></li>
+    <li class="rv"><div><h3>عمالة وإشراف</h3><p>فريق التنفيذ ومهندس الموقع والتقارير الأسبوعية.</p></div></li>
+    <li class="rv"><div><h3>إدارة وضمان</h3><p>إدارة المشروع والتسليم وضمان مكتوب لعشر سنوات.</p></div></li>
+  </ol>
+</div></section>
+<section class="band"><div class="wrap"><h2>رقمك أعجبك؟ خلينا نتأكد منه.</h2><div class="cta"><a class="btn fill" href="calculator.html">احسب ميزانيتك <svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></a><a class="btn line" href="contact.html">اطلب عرض سعر</a></div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="ft">
+    <div><a class="logo" href="index.html">البناء <b>الذهبي</b></a><p style="max-width:34ch">مقاولات سكنية فاخرة: بناء وتشطيب وترميم بسعر ثابت وجدول واضح.</p></div>
+    <div><h4>الصفحات</h4><ul><li><a href="index.html">الرئيسية</a></li><li><a href="services.html">خدماتنا</a></li><li><a href="projects.html">أعمالنا</a></li><li><a href="calculator.html">حاسبة التكلفة</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></div>
+    <div><h4>تواصل</h4><ul><li>الرقم تجريبي (نموذج)</li><li>القاهرة الجديدة</li><li>السبت إلى الخميس، 9 ص إلى 6 م</li></ul></div>
+  </div>
+  <div class="fb"><span>© 2026 البناء الذهبي للمقاولات</span><span>نموذج تصميم (Concept Demo): شركة وأسماء وأرقام وأسعار وصور توضيحية وليست حقيقية. الصور من Pexels بترخيص مجاني، <a href="credits.html">مصادر الصور</a>.</span></div>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
